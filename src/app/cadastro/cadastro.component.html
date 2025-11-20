@@ -1,0 +1,57 @@
+<h1>Cadastro de Usuários</h1>
+<p>Preencha o formulário para acessar os serviços da nossa biblioteca online.</p>
+
+<form [formGroup]="cadastroForm" (ngSubmit)="onSubmit()">
+  <p>
+    <mat-form-field appearance="outline">
+      <mat-label>Nome</mat-label>
+      <input matInput placeholder="Informe seu nome" formControlName="nome">
+      <mat-icon matSuffix>person</mat-icon>
+    </mat-form-field>
+  </p>
+
+  <p>
+    <mat-form-field appearance="outline">
+      <mat-label>Email</mat-label>
+      <input matInput placeholder="Informe seu email" formControlName="email">
+      <mat-icon matSuffix>mail</mat-icon>
+    </mat-form-field>
+  </p>
+
+  <p>
+    <mat-form-field appearance="outline">
+      <mat-label>Telefone</mat-label>
+      <input matInput placeholder="Informe seu telefone" formControlName="telefone">
+      <mat-icon matSuffix>call</mat-icon>
+    </mat-form-field>
+  </p>
+
+  <p>
+    <mat-form-field appearance="outline">
+      <mat-label>Senha</mat-label>
+      <input type="password" matInput placeholder="Informe sua senha" formControlName="senha">
+    </mat-form-field>
+  </p>
+
+  <p>
+    <mat-form-field appearance="outline">
+      <mat-label>Tipo de Usuário</mat-label>
+      <mat-select formControlName="tipoUsuario">
+        <mat-option value="aluno">Aluno</mat-option>
+        <mat-option value="professor">Professor</mat-option>
+        <mat-option value="visitante">Visitante</mat-option>
+      </mat-select>
+    </mat-form-field>
+  </p>
+
+  <p>
+    <mat-form-field appearance="outline">
+      <mat-label>Endereço</mat-label>
+      <input matInput placeholder="Informe seu endereço" formControlName="endereco">
+    </mat-form-field>
+  </p>
+
+  <p>
+    <button mat-raised-button color="primary" type="submit">Cadastrar</button>
+  </p>
+</form>

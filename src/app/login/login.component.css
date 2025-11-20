@@ -1,0 +1,132 @@
+.login-form {
+  background: #ffffff;
+  padding: 50px 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.login-form h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #4a00e0;
+}
+
+.login-form h2 {
+  font-size: 22px;
+  margin: 0;
+  color: #444;
+}
+
+.login-form h3 {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #777;
+  text-align: center;
+}
+
+mat-form-field {
+  margin-bottom: 20px;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 500px;
+  margin-left: 500px;
+}
+
+mat-icon {
+  color: #4a00e0;
+}
+
+button.entrar {
+  padding: 14px;
+  background-color: #4a00e0;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  justify-content: center;
+  margin-left: 48%;
+}
+
+button.entrar {
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+}
+
+.options {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+a {
+  color: #4a00e0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  display: flex;
+  justify-content: center;
+}
+
+a:hover {
+  color: #651c77;
+  display: flex;
+  justify-content: center;
+}
+
+.register {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.register a {
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .login-form {
+    padding: 30px 20px;
+  }
+
+  .login-form h1 {
+    font-size: 26px;
+  }
+
+  .login-form h2 {
+    font-size: 18px;
+  }
+
+  .login-form h3 {
+    font-size: 14px;
+  }
+}
+
+h1{
+  padding: 20px;
+  font-size: 50px;
+  font-weight: bolder;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4a00e0
+}
+
+h2, h3{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color:#444;
+  font-size: 24px;
+}

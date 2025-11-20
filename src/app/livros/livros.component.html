@@ -1,0 +1,76 @@
+<h1>Explore a nossa Biblioteca</h1>
+<p>Escolha seus livros favoritos e monte sua lista de interesse</p>
+<p>Faça Login para poder favoritar e selecionar livros</p>
+
+<!-- Ícone de Favoritos no canto superior direito -->
+<div class="favoritos-icon">
+  <button mat-icon-button (click)="mostrarFavoritos = !mostrarFavoritos">
+    <mat-icon>favorite</mat-icon>
+  </button>
+
+  <div *ngIf="mostrarFavoritos" class="painel-favoritos">
+    <h3>Favoritos</h3>
+    <div *ngIf="favoritos.length === 0">Nenhum livro favoritado ainda.</div>
+    <mat-list *ngIf="favoritos.length > 0">
+      <mat-list-item *ngFor="let livro of favoritos">
+        {{ livro.titulo }}
+        <button mat-icon-button color="warn" (click)="removerFavorito(livro)">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </mat-list-item>
+    </mat-list>
+  </div>
+</div>
+
+<div class="logout-icon">
+  <button style="color: white;" *ngIf="authService.isLoggedIn()" mat-button (click)="logout()">
+    <mat-icon style="color: white;">logout</mat-icon>
+    Sair
+  </button>
+</div>
+
+<!-- Ícone do "Carrinho de Leitura" -->
+<div class="leitura-icon">
+  <button mat-icon-button (click)="mostrarLeitura = !mostrarLeitura">
+    <mat-icon>library_books</mat-icon>
+  </button>
+
+  <div *ngIf="mostrarLeitura" class="painel-leitura">
+    <h3>Lista de Leitura</h3>
+    <div *ngIf="listaDeLeitura.length === 0">Nenhum livro selecionado ainda.</div>
+    <mat-list *ngIf="listaDeLeitura.length > 0">
+      <mat-list-item *ngFor="let livro of listaDeLeitura">
+        {{ livro.titulo }}
+        <button mat-icon-button color="warn" (click)="removerDaLeitura(livro)">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </mat-list-item>
+      <button mat-raised-button color="primary" (click)="baixarTodos()">Baixar Todos</button>
+    </mat-list>
+  </div>
+  
+</div>
+
+<!-- Lista de Livros -->
+<mat-card-content>
+  <div class="layout">
+    <mat-card *ngFor="let livro of livros" class="example-card" appearance="outlined">
+      <img mat-card-image class="livro-img" [src]="livro.imagem" alt="{{ livro.titulo }}">
+      <mat-card-content>
+        <h2 class="titulo">{{ livro.titulo }}</h2>
+        <mat-card-title>{{ livro.autor }}</mat-card-title>
+        <mat-card-subtitle>{{ livro.descricao }}</mat-card-subtitle>
+      </mat-card-content>
+      <mat-card-actions *ngIf="authService.isLoggedIn()">
+        <button mat-button color="primary" (click)="favoritarLivro(livro)">
+          <mat-icon>favorite</mat-icon>
+          Favoritar
+        </button>
+        <button mat-button color="accent" (click)="selecionarLivro(livro)">
+          <mat-icon>library_add</mat-icon>
+          Selecionar</button>
+      </mat-card-actions>
+      
+    </mat-card>
+  </div>
+</mat-card-content>

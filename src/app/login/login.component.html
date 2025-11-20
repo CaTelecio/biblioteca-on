@@ -1,0 +1,54 @@
+<!-- <div class="login-container">
+  <div class="login-form">
+    <h1>Login</h1>
+    <h2>Bem-vindo!</h2>
+    <h3>Entre para ter acesso ilimitado</h3>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Usuário</mat-label>
+        <input matInput placeholder="">
+        <mat-icon matSuffix>mail</mat-icon>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Senha</mat-label>
+        <input type="password" matInput placeholder="">
+        <mat-icon matSuffix>visibility</mat-icon>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" type="submit" class="full-width">Entrar</button>
+
+      <div class="options">
+        <mat-checkbox>Lembrar acesso</mat-checkbox>     
+      </div>
+
+      <a href="#" classs="register" >Esqueceu sua senha?</a>
+
+    </form>
+  </div>
+</div> -->
+    <h1>Login</h1>
+    <h2>Bem-vindo!</h2>
+    <h3>Entre para ter acesso ilimitado</h3>
+<form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Usuário</mat-label>
+    <input matInput formControlName="usuario" placeholder="">
+    <mat-icon matSuffix>mail</mat-icon>
+  </mat-form-field>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Senha</mat-label>
+    <input type="password" matInput formControlName="senha" placeholder="">
+    <mat-icon matSuffix>visibility</mat-icon>
+  </mat-form-field>
+
+  <button mat-raised-button color="primary" type="submit" class="entrar">Entrar</button>
+
+  <div class="options">
+    <mat-checkbox formControlName="lembrar">Lembrar acesso</mat-checkbox>
+  </div>
+
+  <a href="#" class="register">Esqueceu sua senha?</a>
+</form>

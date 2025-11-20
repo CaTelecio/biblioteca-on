@@ -1,0 +1,154 @@
+h1 {
+  text-align: center;
+  font-size: 32px;
+  color: #3a0ca3;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+p {
+  text-align: center;
+  font-size: 18px;
+  color: #5e5e5e;
+  margin-bottom: 2rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.example-card {
+  width: 280px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.example-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.example-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+}
+
+.titulo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #3f3f3f;
+  margin: 0.1rem;
+  text-align: justify;
+}
+
+.mat-card-actions {
+  display: flex;
+  justify-content: center;
+  padding: 0 1rem 1rem 1rem;
+  gap: 0.75rem; 
+}
+
+button {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  border-radius: 6px;
+  color: #fff;
+  transition: background 0.3s ease, transform 0.2s ease;
+  padding: 0 1rem 1rem 1rem;
+  gap: 0.75rem; 
+}
+
+button:hover {
+  background-color: #4a00e0;
+  transform: translateY(-2px);
+  color: #fff;
+}
+
+.favoritos-icon,
+.leitura-icon,
+.logout-icon {
+  position: fixed;
+  top: 10px;
+  z-index: 999;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  color: #4a00e0;
+}
+
+.favoritos-icon:hover,
+.leitura-icon:hover,
+.logout-icon:hover {
+  transform: scale(1.2);
+  color: #4a00e0;
+}
+
+.favoritos-icon {
+  right: 180px;
+}
+
+.leitura-icon {
+  right: 120px;
+}
+
+.logout-icon{
+  right: 20px;
+}
+
+.painel-favoritos,
+.painel-leitura {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1rem;
+  max-width: 320px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  margin-top: 10px;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+mat-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding: 8px 0;
+  font-size: 15px;
+}
+
+mat-list-item:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 600px) {
+  .example-card {
+    width: 90%;
+  }
+
+  .favoritos-icon,
+  .leitura-icon {
+    top: 10px;
+    right: 10px;
+  }
+
+  .leitura-icon {
+    right: 60px;
+  }
+}
